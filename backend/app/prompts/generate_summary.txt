@@ -1,0 +1,3 @@
+Generate a concise referral review summary from validated extracted fields.
+All fields must preserve their evidence status and citations.
+Do not add clinical interpretation beyond the uploaded documents.

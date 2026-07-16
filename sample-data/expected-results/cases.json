@@ -1,0 +1,94 @@
+[
+  {
+    "case_id": "case-001",
+    "reason_for_referral": "Persistent lower abdominal pain for approximately six weeks",
+    "medications": [
+      "Metformin 500 mg twice daily",
+      "Ferrograd C one tablet daily"
+    ],
+    "missing_fields": [],
+    "expected_supported_question": "What investigations have already been completed?",
+    "expected_unsupported_question": "What is the recommended treatment plan?"
+  },
+  {
+    "case_id": "case-002",
+    "reason_for_referral": "Recurrent headaches with school absence",
+    "medications": [
+      "Salbutamol inhaler two puffs as needed"
+    ],
+    "missing_fields": [
+      "patient_contact"
+    ],
+    "expected_supported_question": "What investigations have already been completed?",
+    "expected_unsupported_question": "What is the recommended treatment plan?"
+  },
+  {
+    "case_id": "case-003",
+    "reason_for_referral": "Review of abnormal liver enzymes",
+    "medications": [
+      "Ethinylestradiol 30 microgram / levonorgestrel 150 microgram once daily"
+    ],
+    "missing_fields": [
+      "allergies"
+    ],
+    "expected_supported_question": "What investigations have already been completed?",
+    "expected_unsupported_question": "What is the recommended treatment plan?"
+  },
+  {
+    "case_id": "case-004",
+    "reason_for_referral": "Poor weight gain and chronic diarrhoea",
+    "medications": [],
+    "missing_fields": [
+      "medications"
+    ],
+    "expected_supported_question": "What investigations have already been completed?",
+    "expected_unsupported_question": "What is the recommended treatment plan?"
+  },
+  {
+    "case_id": "case-005",
+    "reason_for_referral": null,
+    "medications": [
+      "Paracetamol 1 g up to four times daily as needed"
+    ],
+    "missing_fields": [
+      "reason_for_referral"
+    ],
+    "expected_supported_question": "What investigations have already been completed?",
+    "expected_unsupported_question": "What is the recommended treatment plan?"
+  },
+  {
+    "case_id": "case-006",
+    "reason_for_referral": "Exercise-related palpitations",
+    "medications": [
+      "None reported"
+    ],
+    "missing_fields": [
+      "investigations"
+    ],
+    "expected_supported_question": "What investigations have already been completed?",
+    "expected_unsupported_question": "What is the recommended treatment plan?"
+  },
+  {
+    "case_id": "case-007",
+    "reason_for_referral": "Assessment of persistent eczema",
+    "medications": [
+      "Hydrocortisone 1% ointment twice daily during flares",
+      "Cetirizine 5 mg at night as needed"
+    ],
+    "missing_fields": [],
+    "expected_supported_question": "What investigations have already been completed?",
+    "expected_unsupported_question": "What is the recommended treatment plan?"
+  },
+  {
+    "case_id": "case-008",
+    "reason_for_referral": "Review of chronic cough",
+    "medications": [
+      "Perindopril 5 mg daily"
+    ],
+    "missing_fields": [
+      "referring_clinician"
+    ],
+    "expected_supported_question": "What investigations have already been completed?",
+    "expected_unsupported_question": "What is the recommended treatment plan?"
+  }
+]

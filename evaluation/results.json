@@ -1,0 +1,9 @@
+{
+  "cases_evaluated": 8,
+  "required_field_extraction": 100.0,
+  "medication_extraction_accuracy": 100.0,
+  "citation_validity": 100.0,
+  "unsupported_claim_rate": 0.0,
+  "missing_field_detection": 100.0,
+  "abstention_accuracy": 100.0
+}
